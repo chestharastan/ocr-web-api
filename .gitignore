@@ -7,3 +7,8 @@ storage/
 *.log
 .vscode/
 .idea/
+
+# local data and generated files
+app.db
+doc/
+test_permission.txt
